@@ -1,0 +1,14 @@
+# Ignore the entire Git history and LFS cache
+.git
+.gitattributes
+.gitignore
+
+# Ignore local Python/Node environments
+**/__pycache__
+**/*.pyc
+node_modules
+.next
+
+data/
+experiments/data/
+*.parquet

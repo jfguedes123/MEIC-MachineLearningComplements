@@ -1,0 +1,282 @@
+🚀 Training on cpu
+📥 Materializing 3 tables to local RAM one-by-one...
+   -> ✅ Joining materialized tables...
+✅ Loaded 257686 total reviews.
+🔄 Engineering User Stats and Business Categories...
+   -> Encoding Top 50 Categories...
+✅ User Tower inputs: 6 | Business Tower inputs: 54
+
+🏆 STARTING HYBRID MODEL BAKE-OFF
+
+==========================================
+🔥 Training: Matrix Factorization (ID Only)
+==========================================
+    Epoch 1/500 | Val MSE: 5.5833 | Val RMSE: 2.3629 | Val MAE: 1.8590
+    Epoch 2/500 | Val MSE: 5.3292 | Val RMSE: 2.3085 | Val MAE: 1.8109
+    Epoch 3/500 | Val MSE: 5.0437 | Val RMSE: 2.2458 | Val MAE: 1.7547
+    Epoch 4/500 | Val MSE: 4.7352 | Val RMSE: 2.1761 | Val MAE: 1.6930
+    Epoch 5/500 | Val MSE: 4.4207 | Val RMSE: 2.1026 | Val MAE: 1.6281
+    Epoch 6/500 | Val MSE: 4.1264 | Val RMSE: 2.0314 | Val MAE: 1.5667
+    Epoch 7/500 | Val MSE: 3.8610 | Val RMSE: 1.9650 | Val MAE: 1.5107
+    Epoch 8/500 | Val MSE: 3.6289 | Val RMSE: 1.9050 | Val MAE: 1.4609
+    Epoch 9/500 | Val MSE: 3.4311 | Val RMSE: 1.8523 | Val MAE: 1.4173
+    Epoch 10/500 | Val MSE: 3.2669 | Val RMSE: 1.8074 | Val MAE: 1.3799
+    Epoch 11/500 | Val MSE: 3.1303 | Val RMSE: 1.7693 | Val MAE: 1.3479
+    Epoch 12/500 | Val MSE: 3.0188 | Val RMSE: 1.7375 | Val MAE: 1.3212
+    Epoch 13/500 | Val MSE: 2.9241 | Val RMSE: 1.7100 | Val MAE: 1.2978
+    Epoch 14/500 | Val MSE: 2.8461 | Val RMSE: 1.6870 | Val MAE: 1.2782
+    Epoch 15/500 | Val MSE: 2.7783 | Val RMSE: 1.6668 | Val MAE: 1.2605
+    Epoch 16/500 | Val MSE: 2.7211 | Val RMSE: 1.6496 | Val MAE: 1.2459
+    Epoch 17/500 | Val MSE: 2.6675 | Val RMSE: 1.6333 | Val MAE: 1.2321
+    Epoch 18/500 | Val MSE: 2.6202 | Val RMSE: 1.6187 | Val MAE: 1.2204
+    Epoch 19/500 | Val MSE: 2.5730 | Val RMSE: 1.6040 | Val MAE: 1.2090
+    Epoch 20/500 | Val MSE: 2.5283 | Val RMSE: 1.5901 | Val MAE: 1.1985
+    Epoch 21/500 | Val MSE: 2.4834 | Val RMSE: 1.5759 | Val MAE: 1.1882
+    Epoch 22/500 | Val MSE: 2.4406 | Val RMSE: 1.5622 | Val MAE: 1.1784
+    Epoch 23/500 | Val MSE: 2.3964 | Val RMSE: 1.5480 | Val MAE: 1.1686
+    Epoch 24/500 | Val MSE: 2.3542 | Val RMSE: 1.5343 | Val MAE: 1.1598
+    Epoch 25/500 | Val MSE: 2.3104 | Val RMSE: 1.5200 | Val MAE: 1.1506
+    Epoch 26/500 | Val MSE: 2.2687 | Val RMSE: 1.5062 | Val MAE: 1.1421
+    Epoch 27/500 | Val MSE: 2.2262 | Val RMSE: 1.4921 | Val MAE: 1.1329
+    Epoch 28/500 | Val MSE: 2.1864 | Val RMSE: 1.4786 | Val MAE: 1.1251
+    Epoch 29/500 | Val MSE: 2.1451 | Val RMSE: 1.4646 | Val MAE: 1.1167
+    Epoch 30/500 | Val MSE: 2.1078 | Val RMSE: 1.4518 | Val MAE: 1.1091
+    Epoch 31/500 | Val MSE: 2.0692 | Val RMSE: 1.4385 | Val MAE: 1.1014
+    Epoch 32/500 | Val MSE: 2.0342 | Val RMSE: 1.4263 | Val MAE: 1.0940
+    Epoch 33/500 | Val MSE: 1.9983 | Val RMSE: 1.4136 | Val MAE: 1.0866
+    Epoch 34/500 | Val MSE: 1.9659 | Val RMSE: 1.4021 | Val MAE: 1.0802
+    Epoch 35/500 | Val MSE: 1.9336 | Val RMSE: 1.3905 | Val MAE: 1.0728
+    Epoch 36/500 | Val MSE: 1.9038 | Val RMSE: 1.3798 | Val MAE: 1.0666
+    Epoch 37/500 | Val MSE: 1.8751 | Val RMSE: 1.3694 | Val MAE: 1.0601
+    Epoch 38/500 | Val MSE: 1.8490 | Val RMSE: 1.3598 | Val MAE: 1.0546
+    Epoch 39/500 | Val MSE: 1.8239 | Val RMSE: 1.3505 | Val MAE: 1.0478
+    Epoch 40/500 | Val MSE: 1.8016 | Val RMSE: 1.3422 | Val MAE: 1.0427
+    Epoch 41/500 | Val MSE: 1.7785 | Val RMSE: 1.3336 | Val MAE: 1.0373
+    Epoch 42/500 | Val MSE: 1.7596 | Val RMSE: 1.3265 | Val MAE: 1.0320
+    Epoch 43/500 | Val MSE: 1.7392 | Val RMSE: 1.3188 | Val MAE: 1.0276
+    Epoch 44/500 | Val MSE: 1.7234 | Val RMSE: 1.3128 | Val MAE: 1.0227
+    Epoch 45/500 | Val MSE: 1.7053 | Val RMSE: 1.3059 | Val MAE: 1.0184
+    Epoch 46/500 | Val MSE: 1.6911 | Val RMSE: 1.3004 | Val MAE: 1.0145
+    Epoch 47/500 | Val MSE: 1.6770 | Val RMSE: 1.2950 | Val MAE: 1.0098
+    Epoch 48/500 | Val MSE: 1.6643 | Val RMSE: 1.2901 | Val MAE: 1.0065
+    Epoch 49/500 | Val MSE: 1.6520 | Val RMSE: 1.2853 | Val MAE: 1.0027
+    Epoch 50/500 | Val MSE: 1.6418 | Val RMSE: 1.2813 | Val MAE: 0.9998
+    Epoch 51/500 | Val MSE: 1.6312 | Val RMSE: 1.2772 | Val MAE: 0.9966
+    Epoch 52/500 | Val MSE: 1.6218 | Val RMSE: 1.2735 | Val MAE: 0.9945
+    Epoch 53/500 | Val MSE: 1.6129 | Val RMSE: 1.2700 | Val MAE: 0.9914
+    Epoch 54/500 | Val MSE: 1.6051 | Val RMSE: 1.2669 | Val MAE: 0.9894
+    Epoch 55/500 | Val MSE: 1.5964 | Val RMSE: 1.2635 | Val MAE: 0.9876
+    Epoch 56/500 | Val MSE: 1.5907 | Val RMSE: 1.2612 | Val MAE: 0.9852
+    Epoch 57/500 | Val MSE: 1.5838 | Val RMSE: 1.2585 | Val MAE: 0.9831
+    Epoch 58/500 | Val MSE: 1.5784 | Val RMSE: 1.2563 | Val MAE: 0.9815
+    Epoch 59/500 | Val MSE: 1.5720 | Val RMSE: 1.2538 | Val MAE: 0.9797
+    Epoch 60/500 | Val MSE: 1.5680 | Val RMSE: 1.2522 | Val MAE: 0.9783
+    Epoch 61/500 | Val MSE: 1.5625 | Val RMSE: 1.2500 | Val MAE: 0.9766
+    Epoch 62/500 | Val MSE: 1.5586 | Val RMSE: 1.2484 | Val MAE: 0.9757
+    Epoch 63/500 | Val MSE: 1.5542 | Val RMSE: 1.2467 | Val MAE: 0.9739
+    Epoch 64/500 | Val MSE: 1.5517 | Val RMSE: 1.2457 | Val MAE: 0.9727
+    Epoch 65/500 | Val MSE: 1.5466 | Val RMSE: 1.2436 | Val MAE: 0.9718
+    Epoch 66/500 | Val MSE: 1.5440 | Val RMSE: 1.2426 | Val MAE: 0.9711
+    Epoch 67/500 | Val MSE: 1.5397 | Val RMSE: 1.2408 | Val MAE: 0.9702
+    Epoch 68/500 | Val MSE: 1.5383 | Val RMSE: 1.2403 | Val MAE: 0.9691
+    Epoch 69/500 | Val MSE: 1.5342 | Val RMSE: 1.2386 | Val MAE: 0.9684
+    Epoch 70/500 | Val MSE: 1.5327 | Val RMSE: 1.2380 | Val MAE: 0.9677
+    Epoch 71/500 | Val MSE: 1.5298 | Val RMSE: 1.2369 | Val MAE: 0.9665
+    Epoch 72/500 | Val MSE: 1.5271 | Val RMSE: 1.2358 | Val MAE: 0.9668
+    Epoch 73/500 | Val MSE: 1.5253 | Val RMSE: 1.2350 | Val MAE: 0.9653
+    Epoch 74/500 | Val MSE: 1.5233 | Val RMSE: 1.2342 | Val MAE: 0.9652
+    Epoch 75/500 | Val MSE: 1.5207 | Val RMSE: 1.2332 | Val MAE: 0.9644
+    Epoch 76/500 | Val MSE: 1.5199 | Val RMSE: 1.2329 | Val MAE: 0.9640
+    Epoch 77/500 | Val MSE: 1.5177 | Val RMSE: 1.2320 | Val MAE: 0.9632
+    Epoch 78/500 | Val MSE: 1.5169 | Val RMSE: 1.2316 | Val MAE: 0.9627
+    Epoch 79/500 | Val MSE: 1.5142 | Val RMSE: 1.2305 | Val MAE: 0.9622
+    Epoch 80/500 | Val MSE: 1.5140 | Val RMSE: 1.2305 | Val MAE: 0.9620
+    Epoch 81/500 | Val MSE: 1.5113 | Val RMSE: 1.2294 | Val MAE: 0.9616
+    Epoch 82/500 | Val MSE: 1.5108 | Val RMSE: 1.2291 | Val MAE: 0.9614
+    Epoch 83/500 | Val MSE: 1.5096 | Val RMSE: 1.2287 | Val MAE: 0.9607
+    Epoch 84/500 | Val MSE: 1.5082 | Val RMSE: 1.2281 | Val MAE: 0.9607
+    Epoch 85/500 | Val MSE: 1.5072 | Val RMSE: 1.2277 | Val MAE: 0.9601
+    Epoch 86/500 | Val MSE: 1.5055 | Val RMSE: 1.2270 | Val MAE: 0.9606
+    Epoch 87/500 | Val MSE: 1.5047 | Val RMSE: 1.2267 | Val MAE: 0.9599
+    Epoch 88/500 | Val MSE: 1.5046 | Val RMSE: 1.2266 | Val MAE: 0.9594
+    Epoch 89/500 | Val MSE: 1.5031 | Val RMSE: 1.2260 | Val MAE: 0.9592
+    Epoch 90/500 | Val MSE: 1.5031 | Val RMSE: 1.2260 | Val MAE: 0.9584
+    Epoch 91/500 | Val MSE: 1.5012 | Val RMSE: 1.2252 | Val MAE: 0.9588
+    Epoch 92/500 | Val MSE: 1.5007 | Val RMSE: 1.2250 | Val MAE: 0.9587
+    Epoch 93/500 | Val MSE: 1.5005 | Val RMSE: 1.2249 | Val MAE: 0.9580
+    Epoch 94/500 | Val MSE: 1.4998 | Val RMSE: 1.2247 | Val MAE: 0.9579
+    Epoch 95/500 | Val MSE: 1.4988 | Val RMSE: 1.2243 | Val MAE: 0.9576
+    Epoch 96/500 | Val MSE: 1.4984 | Val RMSE: 1.2241 | Val MAE: 0.9575
+    Epoch 97/500 | Val MSE: 1.4975 | Val RMSE: 1.2237 | Val MAE: 0.9574
+    Epoch 98/500 | Val MSE: 1.4972 | Val RMSE: 1.2236 | Val MAE: 0.9575
+    Epoch 99/500 | Val MSE: 1.4970 | Val RMSE: 1.2235 | Val MAE: 0.9567
+    Epoch 100/500 | Val MSE: 1.4958 | Val RMSE: 1.2230 | Val MAE: 0.9572
+    Epoch 101/500 | Val MSE: 1.4952 | Val RMSE: 1.2228 | Val MAE: 0.9571
+    Epoch 102/500 | Val MSE: 1.4952 | Val RMSE: 1.2228 | Val MAE: 0.9566
+    Epoch 103/500 | Val MSE: 1.4944 | Val RMSE: 1.2225 | Val MAE: 0.9563
+    Epoch 104/500 | Val MSE: 1.4943 | Val RMSE: 1.2224 | Val MAE: 0.9563
+    Epoch 105/500 | Val MSE: 1.4933 | Val RMSE: 1.2220 | Val MAE: 0.9560
+    Epoch 106/500 | Val MSE: 1.4938 | Val RMSE: 1.2222 | Val MAE: 0.9558
+    Epoch 107/500 | Val MSE: 1.4928 | Val RMSE: 1.2218 | Val MAE: 0.9558
+    Epoch 108/500 | Val MSE: 1.4923 | Val RMSE: 1.2216 | Val MAE: 0.9561
+    Epoch 109/500 | Val MSE: 1.4920 | Val RMSE: 1.2215 | Val MAE: 0.9558
+    Epoch 110/500 | Val MSE: 1.4913 | Val RMSE: 1.2212 | Val MAE: 0.9561
+    Epoch 111/500 | Val MSE: 1.4914 | Val RMSE: 1.2212 | Val MAE: 0.9554
+    Epoch 112/500 | Val MSE: 1.4912 | Val RMSE: 1.2211 | Val MAE: 0.9553
+    Epoch 113/500 | Val MSE: 1.4910 | Val RMSE: 1.2211 | Val MAE: 0.9550
+    Epoch 114/500 | Val MSE: 1.4899 | Val RMSE: 1.2206 | Val MAE: 0.9557
+    Epoch 115/500 | Val MSE: 1.4907 | Val RMSE: 1.2210 | Val MAE: 0.9546
+    Epoch 116/500 | Val MSE: 1.4900 | Val RMSE: 1.2206 | Val MAE: 0.9548
+    Epoch 117/500 | Val MSE: 1.4892 | Val RMSE: 1.2203 | Val MAE: 0.9551
+    Epoch 118/500 | Val MSE: 1.4898 | Val RMSE: 1.2206 | Val MAE: 0.9545
+    Epoch 119/500 | Val MSE: 1.4893 | Val RMSE: 1.2204 | Val MAE: 0.9546
+    Epoch 120/500 | Val MSE: 1.4890 | Val RMSE: 1.2203 | Val MAE: 0.9546
+    Epoch 121/500 | Val MSE: 1.4885 | Val RMSE: 1.2201 | Val MAE: 0.9545
+    Epoch 122/500 | Val MSE: 1.4883 | Val RMSE: 1.2200 | Val MAE: 0.9546
+    Epoch 123/500 | Val MSE: 1.4881 | Val RMSE: 1.2199 | Val MAE: 0.9544
+    Epoch 124/500 | Val MSE: 1.4878 | Val RMSE: 1.2197 | Val MAE: 0.9548
+    Epoch 125/500 | Val MSE: 1.4873 | Val RMSE: 1.2196 | Val MAE: 0.9545
+    Epoch 126/500 | Val MSE: 1.4879 | Val RMSE: 1.2198 | Val MAE: 0.9541
+    Epoch 127/500 | Val MSE: 1.4868 | Val RMSE: 1.2194 | Val MAE: 0.9545
+    Epoch 128/500 | Val MSE: 1.4876 | Val RMSE: 1.2197 | Val MAE: 0.9540
+    Epoch 129/500 | Val MSE: 1.4870 | Val RMSE: 1.2194 | Val MAE: 0.9542
+    Epoch 130/500 | Val MSE: 1.4873 | Val RMSE: 1.2196 | Val MAE: 0.9538
+    Epoch 131/500 | Val MSE: 1.4868 | Val RMSE: 1.2193 | Val MAE: 0.9540
+    Epoch 132/500 | Val MSE: 1.4871 | Val RMSE: 1.2195 | Val MAE: 0.9536
+    Epoch 133/500 | Val MSE: 1.4865 | Val RMSE: 1.2192 | Val MAE: 0.9537
+    Epoch 134/500 | Val MSE: 1.4866 | Val RMSE: 1.2193 | Val MAE: 0.9537
+    Epoch 135/500 | Val MSE: 1.4859 | Val RMSE: 1.2190 | Val MAE: 0.9536
+    Epoch 136/500 | Val MSE: 1.4866 | Val RMSE: 1.2193 | Val MAE: 0.9535
+    Epoch 137/500 | Val MSE: 1.4861 | Val RMSE: 1.2191 | Val MAE: 0.9530
+    Epoch 138/500 | Val MSE: 1.4858 | Val RMSE: 1.2189 | Val MAE: 0.9539
+    Epoch 139/500 | Val MSE: 1.4858 | Val RMSE: 1.2189 | Val MAE: 0.9532
+    Epoch 140/500 | Val MSE: 1.4857 | Val RMSE: 1.2189 | Val MAE: 0.9538
+    Epoch 141/500 | Val MSE: 1.4849 | Val RMSE: 1.2185 | Val MAE: 0.9536
+    Epoch 142/500 | Val MSE: 1.4859 | Val RMSE: 1.2190 | Val MAE: 0.9531
+    Epoch 143/500 | Val MSE: 1.4849 | Val RMSE: 1.2185 | Val MAE: 0.9536
+    Epoch 144/500 | Val MSE: 1.4853 | Val RMSE: 1.2187 | Val MAE: 0.9532
+    Epoch 145/500 | Val MSE: 1.4850 | Val RMSE: 1.2186 | Val MAE: 0.9531
+    Epoch 146/500 | Val MSE: 1.4852 | Val RMSE: 1.2187 | Val MAE: 0.9530
+    Epoch 147/500 | Val MSE: 1.4850 | Val RMSE: 1.2186 | Val MAE: 0.9527
+    Epoch 148/500 | Val MSE: 1.4850 | Val RMSE: 1.2186 | Val MAE: 0.9532
+    Epoch 149/500 | Val MSE: 1.4846 | Val RMSE: 1.2185 | Val MAE: 0.9530
+    Epoch 150/500 | Val MSE: 1.4849 | Val RMSE: 1.2186 | Val MAE: 0.9531
+    Epoch 151/500 | Val MSE: 1.4847 | Val RMSE: 1.2185 | Val MAE: 0.9530
+    Epoch 152/500 | Val MSE: 1.4843 | Val RMSE: 1.2183 | Val MAE: 0.9534
+    Epoch 153/500 | Val MSE: 1.4839 | Val RMSE: 1.2182 | Val MAE: 0.9533
+    Epoch 154/500 | Val MSE: 1.4847 | Val RMSE: 1.2185 | Val MAE: 0.9530
+    Epoch 155/500 | Val MSE: 1.4844 | Val RMSE: 1.2183 | Val MAE: 0.9528
+    Epoch 156/500 | Val MSE: 1.4840 | Val RMSE: 1.2182 | Val MAE: 0.9530
+    Epoch 157/500 | Val MSE: 1.4840 | Val RMSE: 1.2182 | Val MAE: 0.9530
+    Epoch 158/500 | Val MSE: 1.4844 | Val RMSE: 1.2184 | Val MAE: 0.9527
+    Epoch 159/500 | Val MSE: 1.4838 | Val RMSE: 1.2181 | Val MAE: 0.9530
+    Epoch 160/500 | Val MSE: 1.4841 | Val RMSE: 1.2183 | Val MAE: 0.9532
+    Epoch 161/500 | Val MSE: 1.4837 | Val RMSE: 1.2181 | Val MAE: 0.9529
+    Epoch 162/500 | Val MSE: 1.4838 | Val RMSE: 1.2181 | Val MAE: 0.9531
+    Epoch 163/500 | Val MSE: 1.4846 | Val RMSE: 1.2184 | Val MAE: 0.9523
+    Epoch 164/500 | Val MSE: 1.4842 | Val RMSE: 1.2183 | Val MAE: 0.9525
+    Epoch 165/500 | Val MSE: 1.4837 | Val RMSE: 1.2181 | Val MAE: 0.9529
+    Epoch 166/500 | Val MSE: 1.4835 | Val RMSE: 1.2180 | Val MAE: 0.9530
+    Epoch 167/500 | Val MSE: 1.4844 | Val RMSE: 1.2183 | Val MAE: 0.9522
+    Epoch 168/500 | Val MSE: 1.4838 | Val RMSE: 1.2181 | Val MAE: 0.9529
+    Epoch 169/500 | Val MSE: 1.4830 | Val RMSE: 1.2178 | Val MAE: 0.9535
+    Epoch 170/500 | Val MSE: 1.4835 | Val RMSE: 1.2180 | Val MAE: 0.9529
+    Epoch 171/500 | Val MSE: 1.4831 | Val RMSE: 1.2178 | Val MAE: 0.9530
+    Epoch 172/500 | Val MSE: 1.4833 | Val RMSE: 1.2179 | Val MAE: 0.9529
+    Epoch 173/500 | Val MSE: 1.4839 | Val RMSE: 1.2181 | Val MAE: 0.9522
+    Epoch 174/500 | Val MSE: 1.4835 | Val RMSE: 1.2180 | Val MAE: 0.9525
+    Epoch 175/500 | Val MSE: 1.4834 | Val RMSE: 1.2179 | Val MAE: 0.9529
+    Epoch 176/500 | Val MSE: 1.4830 | Val RMSE: 1.2178 | Val MAE: 0.9525
+    Epoch 177/500 | Val MSE: 1.4833 | Val RMSE: 1.2179 | Val MAE: 0.9526
+    Epoch 178/500 | Val MSE: 1.4833 | Val RMSE: 1.2179 | Val MAE: 0.9526
+    Epoch 179/500 | Val MSE: 1.4832 | Val RMSE: 1.2179 | Val MAE: 0.9527
+    Epoch 180/500 | Val MSE: 1.4831 | Val RMSE: 1.2178 | Val MAE: 0.9529
+    Epoch 181/500 | Val MSE: 1.4834 | Val RMSE: 1.2179 | Val MAE: 0.9523
+    Epoch 182/500 | Val MSE: 1.4831 | Val RMSE: 1.2178 | Val MAE: 0.9526
+    Epoch 183/500 | Val MSE: 1.4834 | Val RMSE: 1.2180 | Val MAE: 0.9524
+    Epoch 184/500 | Val MSE: 1.4832 | Val RMSE: 1.2179 | Val MAE: 0.9527
+    🛑 Early stopping triggered! Best Val RMSE was 1.2178
+
+==========================================
+🔥 Training: Standard NCF (Hybrid)
+==========================================
+    Epoch 1/500 | Val MSE: 1.4574 | Val RMSE: 1.2072 | Val MAE: 0.9520
+    Epoch 2/500 | Val MSE: 1.4414 | Val RMSE: 1.2006 | Val MAE: 0.9457
+    Epoch 3/500 | Val MSE: 1.4397 | Val RMSE: 1.1999 | Val MAE: 0.9431
+    Epoch 4/500 | Val MSE: 1.4411 | Val RMSE: 1.2005 | Val MAE: 0.9385
+    Epoch 5/500 | Val MSE: 1.4445 | Val RMSE: 1.2019 | Val MAE: 0.9385
+    Epoch 6/500 | Val MSE: 1.4666 | Val RMSE: 1.2110 | Val MAE: 0.9422
+    Epoch 7/500 | Val MSE: 1.5148 | Val RMSE: 1.2308 | Val MAE: 0.9307
+    Epoch 8/500 | Val MSE: 1.6050 | Val RMSE: 1.2669 | Val MAE: 0.9474
+    Epoch 9/500 | Val MSE: 1.6760 | Val RMSE: 1.2946 | Val MAE: 0.9609
+    Epoch 10/500 | Val MSE: 1.7533 | Val RMSE: 1.3241 | Val MAE: 0.9707
+    Epoch 11/500 | Val MSE: 1.7582 | Val RMSE: 1.3260 | Val MAE: 0.9580
+    Epoch 12/500 | Val MSE: 1.7712 | Val RMSE: 1.3309 | Val MAE: 0.9575
+    Epoch 13/500 | Val MSE: 1.7635 | Val RMSE: 1.3280 | Val MAE: 0.9545
+    Epoch 14/500 | Val MSE: 1.7440 | Val RMSE: 1.3206 | Val MAE: 0.9432
+    Epoch 15/500 | Val MSE: 1.7300 | Val RMSE: 1.3153 | Val MAE: 0.9354
+    Epoch 16/500 | Val MSE: 1.7367 | Val RMSE: 1.3178 | Val MAE: 0.9330
+    Epoch 17/500 | Val MSE: 1.7298 | Val RMSE: 1.3152 | Val MAE: 0.9297
+    Epoch 18/500 | Val MSE: 1.7146 | Val RMSE: 1.3094 | Val MAE: 0.9251
+    🛑 Early stopping triggered! Best Val RMSE was 1.1999
+
+==========================================
+🔥 Training: Two-Tower (Hybrid)
+==========================================
+    Epoch 1/500 | Val MSE: 1.4568 | Val RMSE: 1.2070 | Val MAE: 0.9598
+    Epoch 2/500 | Val MSE: 1.4449 | Val RMSE: 1.2020 | Val MAE: 0.9441
+    Epoch 3/500 | Val MSE: 1.4407 | Val RMSE: 1.2003 | Val MAE: 0.9544
+    Epoch 4/500 | Val MSE: 1.4367 | Val RMSE: 1.1986 | Val MAE: 0.9441
+    Epoch 5/500 | Val MSE: 1.4415 | Val RMSE: 1.2006 | Val MAE: 0.9424
+    Epoch 6/500 | Val MSE: 1.4684 | Val RMSE: 1.2118 | Val MAE: 0.9336
+    Epoch 7/500 | Val MSE: 1.5128 | Val RMSE: 1.2300 | Val MAE: 0.9368
+    Epoch 8/500 | Val MSE: 1.5949 | Val RMSE: 1.2629 | Val MAE: 0.9506
+    Epoch 9/500 | Val MSE: 1.6759 | Val RMSE: 1.2945 | Val MAE: 0.9560
+    Epoch 10/500 | Val MSE: 1.6770 | Val RMSE: 1.2950 | Val MAE: 0.9503
+    Epoch 11/500 | Val MSE: 1.7175 | Val RMSE: 1.3105 | Val MAE: 0.9529
+    Epoch 12/500 | Val MSE: 1.7025 | Val RMSE: 1.3048 | Val MAE: 0.9340
+    Epoch 13/500 | Val MSE: 1.7134 | Val RMSE: 1.3090 | Val MAE: 0.9518
+    Epoch 14/500 | Val MSE: 1.7026 | Val RMSE: 1.3048 | Val MAE: 0.9269
+    Epoch 15/500 | Val MSE: 1.7042 | Val RMSE: 1.3055 | Val MAE: 0.9260
+    Epoch 16/500 | Val MSE: 1.7014 | Val RMSE: 1.3044 | Val MAE: 0.9228
+    Epoch 17/500 | Val MSE: 1.7167 | Val RMSE: 1.3102 | Val MAE: 0.9188
+    Epoch 18/500 | Val MSE: 1.7133 | Val RMSE: 1.3089 | Val MAE: 0.9147
+    Epoch 19/500 | Val MSE: 1.7139 | Val RMSE: 1.3092 | Val MAE: 0.9201
+    🛑 Early stopping triggered! Best Val RMSE was 1.1986
+
+==========================================
+🔥 Training: Wide & Deep (Hybrid)
+==========================================
+    Epoch 1/500 | Val MSE: 1.4601 | Val RMSE: 1.2084 | Val MAE: 0.9583
+    Epoch 2/500 | Val MSE: 1.4468 | Val RMSE: 1.2028 | Val MAE: 0.9498
+    Epoch 3/500 | Val MSE: 1.4420 | Val RMSE: 1.2008 | Val MAE: 0.9482
+    Epoch 4/500 | Val MSE: 1.4400 | Val RMSE: 1.2000 | Val MAE: 0.9376
+    Epoch 5/500 | Val MSE: 1.4408 | Val RMSE: 1.2003 | Val MAE: 0.9403
+    Epoch 6/500 | Val MSE: 1.4591 | Val RMSE: 1.2079 | Val MAE: 0.9363
+    Epoch 7/500 | Val MSE: 1.5079 | Val RMSE: 1.2279 | Val MAE: 0.9444
+    Epoch 8/500 | Val MSE: 1.5863 | Val RMSE: 1.2595 | Val MAE: 0.9551
+    Epoch 9/500 | Val MSE: 1.6846 | Val RMSE: 1.2979 | Val MAE: 0.9658
+    Epoch 10/500 | Val MSE: 1.7524 | Val RMSE: 1.3238 | Val MAE: 0.9728
+    Epoch 11/500 | Val MSE: 1.7858 | Val RMSE: 1.3363 | Val MAE: 0.9838
+    Epoch 12/500 | Val MSE: 1.7879 | Val RMSE: 1.3371 | Val MAE: 0.9767
+    Epoch 13/500 | Val MSE: 1.7863 | Val RMSE: 1.3365 | Val MAE: 0.9716
+    Epoch 14/500 | Val MSE: 1.7763 | Val RMSE: 1.3328 | Val MAE: 0.9647
+    Epoch 15/500 | Val MSE: 1.7804 | Val RMSE: 1.3343 | Val MAE: 0.9642
+    Epoch 16/500 | Val MSE: 1.7745 | Val RMSE: 1.3321 | Val MAE: 0.9605
+    Epoch 17/500 | Val MSE: 1.7641 | Val RMSE: 1.3282 | Val MAE: 0.9572
+    Epoch 18/500 | Val MSE: 1.7590 | Val RMSE: 1.3263 | Val MAE: 0.9564
+    Epoch 19/500 | Val MSE: 1.7461 | Val RMSE: 1.3214 | Val MAE: 0.9492
+    🛑 Early stopping triggered! Best Val RMSE was 1.2000
+
+
+*****************************************************************
+🏆 FINAL HYBRID MODEL COMPARISON
+*****************************************************************
+Model Name                               | RMSE     | MAE     
+-----------------------------------------------------------------
+Two-Tower (Hybrid)                       | 1.1986   | 0.9441
+Standard NCF (Hybrid)                    | 1.1999   | 0.9431
+Wide & Deep (Hybrid)                     | 1.2000   | 0.9376
+Matrix Factorization (ID Only)           | 1.2178   | 0.9535
+*****************************************************************
+

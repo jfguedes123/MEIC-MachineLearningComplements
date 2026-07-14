@@ -1,0 +1,363 @@
+{
+    "RESTAURANTS": {
+        "Ordering Food": [
+            "got",
+            "just",
+            "minutes",
+            "order",
+            "like",
+            "food",
+            "asked",
+            "don",
+            "really",
+            "table",
+            "came",
+            "time",
+            "wait",
+            "room",
+            "people"
+        ],
+        "Food Experience": [
+            "food",
+            "good",
+            "great",
+            "service",
+            "place",
+            "fresh",
+            "ve",
+            "options",
+            "excellent",
+            "quality",
+            "lunch",
+            "awesome",
+            "haven",
+            "atmosphere",
+            "nice"
+        ],
+        "Pizza Service": [
+            "pizza",
+            "crust",
+            "toppings",
+            "wings",
+            "great",
+            "order",
+            "10",
+            "definitely",
+            "slices",
+            "price",
+            "check",
+            "cooked",
+            "garlic",
+            "good",
+            "best"
+        ],
+        "Restaurant Experience": [
+            "friendly",
+            "delicious",
+            "staff",
+            "recommend",
+            "highly",
+            "breakfast",
+            "coffee",
+            "spot",
+            "atmosphere",
+            "nice",
+            "inside",
+            "definitely",
+            "amazing",
+            "food",
+            "toast"
+        ],
+        "Food Ordering": [
+            "chicken",
+            "cheese",
+            "ordered",
+            "restaurant",
+            "sauce",
+            "shrimp",
+            "fries",
+            "dish",
+            "fried",
+            "flavor",
+            "burger",
+            "sandwich",
+            "good",
+            "seafood",
+            "shrimp"
+        ],
+        "Dining Experience": [
+            "love",
+            "place",
+            "great",
+            "amazing",
+            "best",
+            "coming",
+            "thai",
+            "time",
+            "work",
+            "years",
+            "meal",
+            "oysters",
+            "trying",
+            "need",
+            "times"
+        ]
+    },
+    "FOOD": {
+        "Food": [
+            "pizza",
+            "crusty",
+            "cheese"
+        ],
+        "Customer Service": [
+            "rude",
+            "nice",
+            "family"
+        ],
+        "Supermarket?": [
+            "super"
+        ],
+        "Pizza": [
+            "pizza",
+            "crust",
+            "super"
+        ],
+        "Flavor": [
+            "flavors",
+            "ice",
+            "cream"
+        ]
+    },
+    "SHOPPING": {
+        "spacious store": [
+            "store",
+            "clothes"
+        ],
+        "professional experience": [
+            "professional",
+            "great"
+        ],
+        "high-quality experience": [
+            "delicious",
+            "taste"
+        ],
+        "service-focused": [
+            "service",
+            "good"
+        ],
+        "shop experience": [
+            "shop",
+            "store"
+        ],
+        "positive customer experience": [
+            "family",
+            "friend"
+        ],
+        "great experience": [
+            "great"
+        ],
+        "customer support": [
+            "service",
+            "support"
+        ]
+    },
+    "HOME SERVICES": {
+        "Customer Service": [
+            "customerservice"
+        ],
+        "Home Needs": [
+            "store",
+            "house",
+            "apartment",
+            "building",
+            "space"
+        ],
+        "Store Needs": [
+            "item",
+            "ve",
+            "great"
+        ],
+        "Customer Service Interaction": [
+            "call",
+            "phone",
+            "said",
+            "told"
+        ]
+    },
+    "BEAUTY & SPAS": {
+        "Customer Service": [
+            "nails",
+            "palate",
+            "service"
+        ],
+        "Food Quality": [
+            "hair",
+            "taste",
+            "color",
+            "food"
+        ],
+        "Hotel/Spa Experience": [
+            "room",
+            "hotel",
+            "place",
+            "nice",
+            "parking"
+        ],
+        "Professional Services": [
+            "great",
+            "job",
+            "staff",
+            "saloon",
+            "super",
+            "windy"
+        ],
+        "Spa Experiences": [
+            "massage",
+            "spa",
+            "years",
+            "time",
+            "good",
+            "pain"
+        ]
+    },
+    "NIGHTLIFE": {
+        "Nightlife Experience": [
+            "good",
+            "bad"
+        ],
+        "High-Quality Nightlife": [
+            "great",
+            "super"
+        ],
+        "Live Music Nightlife": [
+            "live",
+            "bar"
+        ],
+        "City-Directed Dining": [
+            "city",
+            "steak",
+            "cheese"
+        ],
+        "Customer Interaction Nightlife": [
+            "manager",
+            "waiter",
+            "customer service"
+        ],
+        "Dining Experience Nightlife": [
+            "chicken",
+            "salad",
+            "sauce",
+            "dinner"
+        ]
+    },
+    "HEALTH & MEDICAL": {
+        "Clinical Interactions": [
+            "told",
+            "called",
+            "doctor",
+            "approached",
+            "inspected",
+            "treated"
+        ],
+        "Patient Care": [
+            "surgery",
+            "feeling",
+            " recommendation",
+            "appreciation",
+            "careful"
+        ],
+        "Patient-Friendly Care": [
+            "great",
+            "friendly",
+            "clean",
+            "nice",
+            "positive"
+        ],
+        "Patient- centered Care": [
+            "massage",
+            "spa",
+            "relaxing",
+            "wonderful"
+        ],
+        "Medical Services": [
+            "dentist",
+            "nurse",
+            "surgical",
+            "pediatrician",
+            "orthopedic",
+            "endocrinologist"
+        ]
+    },
+    "LOCAL SERVICES": {
+        "Customer Service": [
+            " staff",
+            "rude",
+            "nice"
+        ],
+        "Food Quality": [
+            "taste",
+            "cold",
+            "delicious"
+        ],
+        "Experience": [
+            " bike",
+            "shop",
+            "place",
+            " staff",
+            " experienced"
+        ],
+        "Service Quality": [
+            "service",
+            " customer",
+            " great",
+            " excellent"
+        ],
+        "Career Growth": [
+            "work",
+            "denied",
+            "done",
+            "able"
+        ],
+        "Problem Solving": [
+            "problem",
+            "appliance",
+            " repair",
+            " fix"
+        ]
+    },
+    "BARS": {
+        "Food Quality": [
+            "taste",
+            "spicy",
+            "delicious"
+        ],
+        "Customer Experience": [
+            "friendliest",
+            "funny",
+            "friendly",
+            "awesome"
+        ],
+        "Food Enrichment": [
+            "ve",
+            "pizza",
+            "mac",
+            "salad"
+        ],
+        "Food Ambience": [
+            "lunch",
+            "place",
+            "like",
+            "h Tibacheta"
+        ],
+        "Customer Service": [
+            "staff",
+            "funny",
+            "friendly"
+        ],
+        "Food Enjoyment": [
+            "best",
+            "delicious",
+            "great"
+        ]
+    }
+}

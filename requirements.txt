@@ -1,0 +1,17 @@
+jupyter
+jupyterlab
+duckdb
+pandas
+python-dotenv
+torch
+scikit-learn
+joblib
+numpy
+requests
+gensim
+vaderSentiment
+statsmodels
+python-louvain
+networkx
+matplotlib
+pyarrow

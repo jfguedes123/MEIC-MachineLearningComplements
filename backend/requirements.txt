@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+duckdb
+pandas
+scikit-learn
+joblib
+numpy
+torch
+python-dotenv
+vaderSentiment
